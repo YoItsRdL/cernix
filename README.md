@@ -139,6 +139,10 @@ Issues and pull requests are welcome. Start with [`CONTRIBUTING.md`](./CONTRIBUT
 
 By participating you agree to the [Code of Conduct](./CODE_OF_CONDUCT.md).
 
+## Author
+
+Made by [Ibon Escalada](https://ibon.work).
+
 ## Support
 
 If Cernix earns its place in your workflow, you can [buy me a coffee](https://buymeacoffee.com/ibonescalap). It is entirely optional, buys nothing, and gates nothing: every feature is available to everyone, forever.
